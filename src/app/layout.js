@@ -8,8 +8,8 @@ import ThemeContextProvider from "../../context/theme-context";
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata = {
-  title: "Sham's Portfolio",
-  description: "Web developer with almost 2 years of experience",
+  title: "Sham Al-Jalam | Frontend Developer",
+  description: "Frontend developer and team lead building production web apps with React, Next.js, and TypeScript.",
 };
 
 export default function RootLayout({ children }) {

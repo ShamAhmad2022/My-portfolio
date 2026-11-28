@@ -5,8 +5,6 @@ import { getErrorMessage, validateString } from "../lib/utilities";
 import ContactFormEmail from "../email/contact-form-email";
 import React from "react";
 
-const resend = new Resend(process.env.RESEND_API_kEY);
-
 export async function sendEmail(formData) {
 
     const senderEmail = formData.get('senderEmail');
@@ -26,6 +24,16 @@ export async function sendEmail(formData) {
             error: "invalid message"
         }
     }
+
+    // Created per request (not at module load) so a missing key returns an error instead of crashing.
+    // RESEND_API_kEY is the old misspelled name, kept as a fallback for existing deployments.
+    const apiKey = process.env.RESEND_API_KEY || process.env.RESEND_API_kEY;
+    if(!apiKey){
+        return {
+            error: "The contact form isn't available right now. Please email me directly."
+        }
+    }
+    const resend = new Resend(apiKey);
 
     let data;
     try{

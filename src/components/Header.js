@@ -49,14 +49,13 @@ function Header() {
         <span className="font-semibold" style={{ display: 'inline-block', color: 'transparent', WebkitBackgroundClip: 'text', backgroundImage: theme === "light" ? 'linear-gradient(to bottom right, #dac24a, #ac8c31' : 'linear-gradient(to bottom right, #c79e55, #c79e55' }}>
           {" "}
           <TypeAnimation
-            sequence={[" Sham, a web developer", 1000]}
+            sequence={[" Sham, a frontend developer and team lead", 1000]}
             speed={10}
             repeat={false}
           />
         </span>
-        with over <span className="font-bold">2 years</span> of experience. I
-        build{" "}
-        <span className="italic">functional, user friendly and responsive</span>{" "}
+        . I build{" "}
+        <span className="italic">functional, user-friendly and responsive</span>{" "}
         websites and web applications. I value <span className="italic">creativity</span> and <span className="italic">responsibility</span> in my work.
 
         {/* My focus is {" "} <span className='underline'>React.js (Next.js)</span> */}
